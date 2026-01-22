@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Asincrónico - Lección 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🕒 JavaScript Asincrónico</h1>
+    <p>Elige método y simula llamada API (3s delay, 50% error)</p>
+    
+    <div class="method-selector">
+      <button class="method-btn active" data-method="callback">1. Callback</button>
+      <button class="method-btn" data-method="promise">2. Promise</button>
+      <button class="method-btn" data-method="async">3. Async/Await</button>
+    </div>
+
+    <button id="apiBtn" class="api-btn">🚀 Consultar API</button>
+    
+    <div id="status" class="status">Listo para probar</div>
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
